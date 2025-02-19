@@ -21,6 +21,7 @@
 | R-18 | Compartir alcancías digitales | permite un usuario pueda compartir su alcancía con los demás mediante un código generado por el backend | Alta |
 | R-19 | Listar gastos de forma ascendente | Permite al usuario listar sus gastos de forma ascendente (de menor a mayor) | Baja |
 | R-20 | Listar gastos de forma descendente | Permite al usuario listar sus gastos de forma descendente (de mayor a menor) | Baja |
+| R-21 | Recuperar contraseña | Permite a los usuarios recuperar sus contraseñas con el email que registraron al crear la cuenta | Baja |
 
 
 
