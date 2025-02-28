@@ -23,6 +23,7 @@
 | R-20 | Recuperar contraseña | Permite a los usuarios recuperar sus contraseñas con el email que registraron al crear la cuenta mediante el protocolo SMTP y JWT | Baja |
 | R-21 | Generar consejos | Permite a los usuarios ver consejos acerca del manejo adecuado de las finanzas en colombia | Baja |
 | R-22 | Generar consejos personalizados | Permite a los usuarios ver consejos acerca del manejo de sus finanzas mediante una API de IA |Media|
+| R-23 | Consultar gastos por fechas | Permite a los usuarios consultar los gastos por un rango de fechas específico |Alta|
 
 
 
