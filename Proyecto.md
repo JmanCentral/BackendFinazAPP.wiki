@@ -1,6 +1,6 @@
 # Home
 
-**Camilo Grimaldo** edited this page yesterday · **38 revisions**
+**Julián Camilo Mancipe** edited this page yesterday · **38 revisions**
 
 | **Integrantes**             | **Correo**                      | **Rol**         |
 |----------------------------|--------------------------------|----------------|
