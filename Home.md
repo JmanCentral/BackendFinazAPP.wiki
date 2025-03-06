@@ -1,5 +1,5 @@
 
-**Alexander Forero** edited this page yesterday · **38 revisions**
+**Julián Mancipe** edited this page yesterday · **38 revisions**
 
 | **Integrantes**             | **Correo**                      | **Rol**         |
 |----------------------------|--------------------------------|----------------|
