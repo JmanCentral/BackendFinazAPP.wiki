@@ -3,7 +3,6 @@
 
 | **Integrantes**             | **Correo**                      | **Rol**         |
 |----------------------------|--------------------------------|----------------|
-
 | Manuel Humberto Pinzón  | manuel@gmail.com   | Desarrollador  |
 | Alexander Forero Consuegra  | alexander@ucentral.edu.co           | Desarrollador      |
 
