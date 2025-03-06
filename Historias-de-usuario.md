@@ -15,17 +15,18 @@
 | HU-11 | Como usuario, quiero visualizar mis gastos en un gráfico de torta para entender mejor mi distribución financiera. | Permite visualizar los gastos junto con el dinero disponible en un gráfico circular. | Alta |
 | HU-12 | Como usuario, quiero crear recordatorios de pagos para evitar olvidos y manejar mis finanzas mejor. | Permite crear recordatorios personalizables para pagos. | Alta |
 | HU-13 | Como usuario, quiero actualizar mis recordatorios a "pagado" o "vencido" para llevar un mejor control de mis obligaciones. | Permite la actualización del estado de los recordatorios y la cancelación de notificaciones programadas. | Media |
-| HU-14 | Como usuario, quiero establecer alertas para controlar mis gastos en cada categoría. | Permite crear alertas personalizadas cuando se sobrepasa un límite definido. | Media |
-| HU-15 | Como usuario, quiero modificar o eliminar alertas para gestionar mejor mis notificaciones de control de gastos. | Permite la modificación y eliminación de alertas. | Media |
-| HU-16 | Como usuario, quiero generar reportes gráficos para analizar mis gastos en diferentes periodos de tiempo. | Permite visualizar los gastos de forma semanal, mensual y anual. | Media |
-| HU-17 | Como usuario, quiero recibir recomendaciones financieras personalizadas para mejorar mi manejo del dinero. | Permite la generación de recomendaciones en base al uso de la app. | Alta |
-| HU-18 | Como usuario, quiero crear alcancías digitales para establecer metas de ahorro a largo plazo. | Permite la creación de alcancías con objetivos específicos (ej. vacaciones, fiesta, etc.). | Alta |
-| HU-19 | Como usuario, quiero listar mis gastos de forma ascendente para visualizar los menores gastos primero. | Permite ordenar los gastos de menor a mayor. | Baja |
-| HU-20 | Como usuario, quiero listar mis gastos de forma descendente para visualizar los mayores gastos primero. | Permite ordenar los gastos de mayor a menor. | Baja |
-| HU-21 | Como usuario, quiero recuperar mi contraseña en caso de olvidarla para poder seguir usando la aplicación. | Permite recuperar la contraseña mediante email usando SMTP y JWT. | Baja |
-| HU-22 | Como usuario, quiero recibir consejos sobre manejo financiero en Colombia para mejorar mis hábitos económicos. | Permite acceder a recomendaciones generales sobre finanzas. | Baja |
-| HU-23 | Como usuario, quiero recibir consejos personalizados basados en mi comportamiento financiero. | Permite la generación de consejos mediante una API de IA. | Media |
-| HU-24 | Como usuario, quiero consultar mis gastos por un rango de fechas específico para analizar mis finanzas en determinado periodo. | Permite filtrar gastos por fecha. | Alta |
+| HU-14 | Como usuario, quiero eliminar recordatorios innecesarios. | Permite la eliminación del de los recordatorios y la cancelación de notificaciones programadas. | Media |
+| HU-15 | Como usuario, quiero establecer alertas para controlar mis gastos en cada categoría. | Permite crear alertas personalizadas cuando se sobrepasa un límite definido. | Media |
+| HU-16 | Como usuario, quiero modificar o eliminar alertas para gestionar mejor mis notificaciones de control de gastos. | Permite la modificación y eliminación de alertas. | Media |
+| HU-17 | Como usuario, quiero generar reportes gráficos para analizar mis gastos en diferentes periodos de tiempo. | Permite visualizar los gastos de forma semanal, mensual y anual. | Media |
+| HU-18 | Como usuario, quiero recibir recomendaciones financieras personalizadas para mejorar mi manejo del dinero. | Permite la generación de recomendaciones en base al uso de la app. | Alta |
+| HU-19 | Como usuario, quiero crear alcancías digitales para establecer metas de ahorro a largo plazo. | Permite la creación de alcancías con objetivos específicos (ej. vacaciones, fiesta, etc.). | Alta |
+| HU-20 | Como usuario, quiero listar mis gastos de forma ascendente para visualizar los menores gastos primero. | Permite ordenar los gastos de menor a mayor. | Baja |
+| HU-21 | Como usuario, quiero listar mis gastos de forma descendente para visualizar los mayores gastos primero. | Permite ordenar los gastos de mayor a menor. | Baja |
+| HU-23 | Como usuario, quiero recuperar mi contraseña en caso de olvidarla para poder seguir usando la aplicación. | Permite recuperar la contraseña mediante email usando SMTP y JWT. | Baja |
+| HU-23 | Como usuario, quiero recibir consejos sobre manejo financiero en Colombia para mejorar mis hábitos económicos. | Permite acceder a recomendaciones generales sobre finanzas. | Baja |
+| HU-24 | Como usuario, quiero recibir consejos personalizados basados en mi comportamiento financiero. | Permite la generación de consejos mediante una API de IA. | Media |
+| HU-25 | Como usuario, quiero consultar mis gastos por un rango de fechas específico para analizar mis finanzas en determinado periodo. | Permite filtrar gastos por fecha. | Alta |
 
 
 
