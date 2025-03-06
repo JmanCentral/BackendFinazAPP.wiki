@@ -27,6 +27,10 @@
 | HU-23 | Como usuario, quiero recibir consejos sobre manejo financiero en Colombia para mejorar mis hábitos económicos. | Permite acceder a recomendaciones generales sobre finanzas. | Baja |
 | HU-24 | Como usuario, quiero recibir consejos personalizados basados en mi comportamiento financiero. | Permite la generación de consejos mediante una API de IA. | Media |
 | HU-25 | Como usuario, quiero consultar mis gastos por un rango de fechas específico para analizar mis finanzas en determinado periodo. | Permite filtrar gastos por fecha. | Alta |
+| HU-26 | Como usuario, quiero registrar un depósito para mi alcancía. | Permite registrar un depósito . | Alta |
+| HU-27 | Como usuario , quiero modificar un depósito de una alcancía en específico. | Permite modificar depósito. | Alta |
+| HU-28 | Como usuario, quiero eliminar un depósito de una alcancía en específico. | Permite eliminar depósito. | Alta |
+
 
 
 
