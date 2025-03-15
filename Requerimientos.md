@@ -30,3 +30,4 @@
 | RF-26 | Registrar depósitos en alcancía | La aplicación deberá permitir **guardar** depósitos dentro de una alcancía digital. | 🔴 Alta |
 | RF-27 | Modificar depósitos en alcancía | La aplicación deberá permitir **editar** depósitos previamente registrados. | 🔴 Alta |
 | RF-28 | Eliminar depósitos en alcancía | La aplicación deberá permitir **borrar** depósitos de una alcancía específica. | 🔴 Alta |
+| RF-29 | Calificar consejos aleatorios | La aplicación deberá permitir **calificar** los consejos predeterminados en me gusta o no me gusta. | 🟡 Media |
