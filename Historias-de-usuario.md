@@ -28,3 +28,4 @@
 | HU-26 | Como usuario, quiero registrar un depósito para mi alcancía. | Permite registrar un depósito . | 🟥 **Alta** |
 | HU-27 | Como usuario, quiero modificar un depósito de una alcancía en específico. | Permite modificar depósito. | 🟥 **Alta** |
 | HU-28 | Como usuario, quiero eliminar un depósito de una alcancía en específico. | Permite eliminar depósito. | 🟥 **Alta** |
+| HU-29 | Como usuario, quiero poder calificar los consejos predeterminados de la app para contribuir si fue bueno o malo el consejo. | Permite calificar los consejos en "me gusta" o "no me gusta".  | 🟨 **Media** |
