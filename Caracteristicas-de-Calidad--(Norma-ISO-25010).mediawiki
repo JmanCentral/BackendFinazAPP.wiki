@@ -1,6 +1,6 @@
 
 |Característica de Calidad | Relevancia | Justificación |
-|------|---------------------|-------------|
+|------|-------|---------|
 | Adecuación Funcional | 🔴 Alta | El software debe cumplir con todos los requerimientos funcionales.|
 |Eficiencia de Desempeño | 🟡 Media | La aplicación debe manejar datos en tiempo real sin retrasos significativos.|
 |Compatibilidad | 🟢 Baja | No se requiere integración con otros sistemas.|
