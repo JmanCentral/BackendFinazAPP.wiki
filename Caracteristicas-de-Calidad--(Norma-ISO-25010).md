@@ -1,8 +1,5 @@
-<html>
-<body>
-<!--StartFragment-->
+
 Característica de Calidad | Relevancia | Justificación
--- | -- | --
 Adecuación Funcional | 🔴 Alta | El software debe cumplir con todos los requerimientos funcionales.
 Eficiencia de Desempeño | 🟡 Media | La aplicación debe manejar datos en tiempo real sin retrasos significativos.
 Compatibilidad | 🟢 Baja | No se requiere integración con otros sistemas.
@@ -12,9 +9,3 @@ Seguridad | 🔴 Alta | Es crítico proteger la información financiera de los u
 Mantenibilidad | 🟡 Media | El software debe ser fácil de actualizar y mantener.
 Flexibilidad | 🟡 Media | La aplicación debe adaptarse a cambios en los requisitos o entorno.
 Protección | 🟡 Media | Es importante prevenir y manejar riesgos y fallos.
-
-<!--EndFragment-->
-</body>
-</html>
-
-
